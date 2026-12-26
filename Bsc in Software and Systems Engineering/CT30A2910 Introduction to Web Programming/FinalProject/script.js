@@ -17,7 +17,7 @@ const currentDateTxt = document.querySelector('.current-date-txt');
 
 const forecastItemsContainer = document.querySelector('.forecast-items-container');
 
-const apiKey = '4e5f3c11708804dcc5b155197bf79891';
+const apiKey = 'APIKEY';
 
 searchBtn.addEventListener('click', () => {
     if (cityInput.value.trim() != '') {
